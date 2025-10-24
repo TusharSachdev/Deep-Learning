@@ -1,4 +1,4 @@
-# Deep Learning–Based Anomaly Detection and Forecasting in Odoo ERP Financial Transactions
+# Deep Learning–Based Anomaly Detection and Forecasting in IT services Financial Transactions
 
 This project demonstrates the use of **deep learning** to detect anomalies and forecast financial transactions in an **Odoo ERP system** using **PyTorch**. The goal is to identify unusual invoices, uncover high-risk partners, and provide actionable business insights for finance teams.
 
